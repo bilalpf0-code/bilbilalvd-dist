@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="no-js is-loading">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>BILBILALVD — عالم الذكاء الاصطناعي بين يديك</title>
+    <meta
+      name="description"
+      content="BILBILALVD منصة لطلب اشتراكات أدوات الذكاء الاصطناعي بخدمة احترافية، شفافية في الأسعار، وتواصل مباشر عبر واتساب."
+    />
+    <meta name="theme-color" content="#04030b" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BILBILALVD — عالم الذكاء الاصطناعي بين يديك" />
+    <meta
+      property="og:description"
+      content="اكتشف أفضل اشتراكات الذكاء الاصطناعي بأسعار مناسبة وخدمة احترافية."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="canonical" href="https://bilbilalvd.com/" />
+    <script>
+      document.documentElement.classList.replace('no-js', 'js');
+      try {
+        var savedLang = localStorage.getItem('bilbilalvd-lang');
+        if (savedLang === 'fr' || savedLang === 'en') {
+          document.documentElement.lang = savedLang;
+          document.documentElement.dir = 'ltr';
+        }
+      } catch (e) {}
+    </script>
+    <noscript>
+      <style>.loader{display:none!important}[data-reveal]{opacity:1!important;transform:none!important}html,body{overflow:auto!important}</style>
+    </noscript>
+    <script type="module" crossorigin src="./assets/index-Dtvqqr6G.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Vss932VF.css">
+  </head>
+  <body class="is-loading">
+    <a class="skip-link" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
+
+    <!-- ═══ Preloader ═══ -->
+    <div class="loader" id="loader" role="status" aria-live="polite" data-i18n-aria="loader.label">
+      <div class="loader__inner">
+        <div class="loader__mark" dir="ltr">BILBILALVD<span class="loader__dot"></span></div>
+        <div class="loader__sub" data-i18n="loader.sub">جارٍ تهيئة التجربة</div>
+        <div class="loader__bar" aria-hidden="true"><span id="loaderBar"></span></div>
+        <div class="loader__num" id="loaderNum" aria-hidden="true">0%</div>
+      </div>
+    </div>
+
+    <!-- ═══ 3D Animated Backdrop ═══ -->
+    <div class="backdrop" aria-hidden="true">
+      <canvas id="webgl"></canvas>
+      <div class="backdrop__grid"></div>
+      <div class="backdrop__glow"></div>
+      <div class="backdrop__vignette"></div>
+      <div class="backdrop__grain"></div>
+    </div>
+
+    <!-- ═══ Chrome ═══ -->
+    <div class="cursor" id="cursor" aria-hidden="true">
+      <span class="cursor__dot"></span>
+      <span class="cursor__ring"></span>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+    <!-- ═══ Header ═══ -->
+    <header class="site-header" id="siteHeader">
+      <div class="site-header__inner container">
+        <a href="#hero" class="brand" aria-label="BILBILALVD">
+          <span class="brand__mark" dir="ltr">
+            <span class="brand__glyph">B</span>
+            <span class="brand__word">BILBILALVD</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#hero" class="nav__link is-active" data-nav="hero" data-i18n="nav.home">الرئيسية</a>
+          <a href="#plans" class="nav__link" data-nav="plans" data-i18n="nav.plans">الاشتراكات</a>
+          <a href="#trust" class="nav__link" data-nav="trust" data-i18n="nav.trust">الأمان والثقة</a>
+          <a href="#reviews" class="nav__link" data-nav="reviews" data-i18n="nav.reviews">آراء العملاء</a>
+          <a href="#faq" class="nav__link" data-nav="faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+          <a href="#contact" class="nav__link" data-nav="contact" data-i18n="nav.contact">التواصل</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-switch__btn is-active" data-lang="ar">AR</button>
+            <button type="button" class="lang-switch__btn" data-lang="fr">FR</button>
+            <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+          </div>
+          <a href="#plans" class="btn btn--small btn--glow header__cta" data-magnetic data-i18n="nav.cta">اطلب الآن</a>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            data-i18n-aria="nav.open"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+        <a href="#hero" class="mobile-menu__link"><small>01</small><span data-i18n="nav.home">الرئيسية</span></a>
+        <a href="#plans" class="mobile-menu__link"><small>02</small><span data-i18n="nav.plans">الاشتراكات</span></a>
+        <a href="#trust" class="mobile-menu__link"><small>03</small><span data-i18n="nav.trust">الأمان والثقة</span></a>
+        <a href="#reviews" class="mobile-menu__link"><small>04</small><span data-i18n="nav.reviews">آراء العملاء</span></a>
+        <a href="#faq" class="mobile-menu__link"><small>05</small><span data-i18n="nav.faq">الأسئلة الشائعة</span></a>
+        <a href="#contact" class="mobile-menu__link"><small>06</small><span data-i18n="nav.contact">التواصل</span></a>
+      </nav>
+      <div class="mobile-menu__foot">
+        <div class="lang-switch lang-switch--mobile" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ar">العربية</button>
+          <button type="button" class="lang-switch__btn" data-lang="fr">Français</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">English</button>
+        </div>
+        <span dir="ltr">+212 665 918 170</span>
+      </div>
+    </div>
+
+    <main id="main">
+      <!-- ═══ Hero ═══ -->
+      <section class="hero" id="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <div class="eyebrow" data-reveal>
+              <span class="eyebrow__pulse" aria-hidden="true"></span>
+              <span data-i18n="hero.badge">منصة اشتراكات الذكاء الاصطناعي</span>
+            </div>
+
+            <div class="hero__brand" dir="ltr" data-reveal>
+              <span class="hero__wordmark" id="heroWordmark" data-text="BILBILALVD">BILBILALVD</span>
+              <span class="hero__brand-sub" data-i18n="hero.tagline">تجربة رقمية بمعايير عالمية</span>
+            </div>
+
+            <h1 class="hero__title" data-reveal data-i18n="hero.title">عالم الذكاء الاصطناعي بين يديك</h1>
+
+            <p class="hero__desc" data-reveal data-i18n="hero.desc">
+              اكتشف أفضل اشتراكات الذكاء الاصطناعي بأسعار مناسبة وخدمة احترافية.
+            </p>
+
+            <div class="hero__actions" data-reveal>
+              <a href="#plans" class="btn btn--glow" data-magnetic>
+                <span data-i18n="hero.ctaPlans">اكتشف الاشتراكات</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </a>
+              <a href="#" class="btn btn--whatsapp" id="heroWhatsapp" data-wa="hello" data-magnetic>
+                <span class="btn__wa-icon" aria-hidden="true"></span>
+                <span data-i18n="hero.ctaWhatsapp">تواصل معنا عبر WhatsApp</span>
+              </a>
+            </div>
+
+            <ul class="hero__notes" data-reveal>
+              <li><span class="note-dot" aria-hidden="true"></span><span data-i18n="hero.note1">الأسعار والتوفر تُؤكَّد قبل الطلب</span></li>
+              <li><span class="note-dot" aria-hidden="true"></span><span data-i18n="hero.note2">دعم مباشر عبر واتساب</span></li>
+              <li><span class="note-dot" aria-hidden="true"></span><span data-i18n="hero.note3">لا نخزّن بيانات البطاقات البنكية</span></li>
+            </ul>
+          </div>
+
+          <div class="hero__aside" aria-hidden="true" data-reveal>
+            <div class="orbit-card">
+              <div class="orbit-card__ring orbit-card__ring--1"></div>
+              <div class="orbit-card__ring orbit-card__ring--2"></div>
+              <div class="orbit-card__core">AI</div>
+              <span class="orbit-card__node orbit-card__node--1"></span>
+              <span class="orbit-card__node orbit-card__node--2"></span>
+              <span class="orbit-card__node orbit-card__node--3"></span>
+            </div>
+            <div class="hero__metric">
+              <span class="hero__metric-label">BILBILALVD</span>
+              <span class="hero__metric-value">AI · ACCESS</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#plans" class="hero__scroll" aria-label="Scroll">
+          <span data-i18n="hero.scroll">استكشف المزيد</span>
+          <span class="hero__scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- ═══ Ticker ═══ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track" id="tickerTrack"></div>
+      </div>
+
+      <!-- ═══ Plans ═══ -->
+      <section class="section plans" id="plans">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <span class="section-kicker" data-i18n="plans.eyebrow">الاشتراكات</span>
+            <h2 class="section-title" data-i18n="plans.title">اختر أداتك، وابدأ الإبداع</h2>
+            <p class="section-sub" data-i18n="plans.subtitle">مجموعة مختارة من أشهر أدوات الذكاء الاصطناعي.</p>
+          </header>
+
+          <div class="notice-bar" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+            <p data-i18n="plans.notice"></p>
+          </div>
+
+          <div class="plans-grid" id="plansGrid"></div>
+        </div>
+      </section>
+
+      <!-- ═══ Security & Trust ═══ -->
+      <section class="section trust" id="trust">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <span class="section-kicker" data-i18n="trust.eyebrow">الأمان والثقة</span>
+            <h2 class="section-title" data-i18n="trust.title">ثقة تُبنى على الشفافية</h2>
+          </header>
+
+          <div class="trust-hero" data-reveal>
+            <div class="trust-hero__shield" aria-hidden="true">
+              <span class="trust-hero__halo"></span>
+              <span class="trust-hero__icon" id="trustShieldIcon"></span>
+            </div>
+            <div class="trust-hero__body">
+              <div class="identity-row">
+                <span class="identity-row__name" dir="ltr">BILBILALVD</span>
+                <span class="verified-badge" id="verifiedBadge" tabindex="0" role="note">
+                  <span class="verified-badge__icon" id="verifiedIcon"></span>
+                  <span data-i18n="trust.verifiedTag">Verified</span>
+                  <span class="verified-badge__tip" data-i18n="trust.verifiedNote"></span>
+                </span>
+              </div>
+              <p class="trust-hero__caption" data-i18n="trust.verifiedNote"></p>
+            </div>
+          </div>
+
+          <div class="pillars-grid" id="pillarsGrid"></div>
+
+          <div class="trust-split">
+            <div class="guarantee-card" data-reveal data-tilt>
+              <span class="guarantee-card__tag" data-i18n="trust.guaranteeTag">موثوقية</span>
+              <h3 data-i18n="trust.guaranteeTitle">ضمان وموثوقية</h3>
+              <ul class="guarantee-list" id="guaranteeList"></ul>
+            </div>
+            <div class="tech-block" data-reveal>
+              <h3 data-i18n="trust.techTitle">معايير الحماية التقنية</h3>
+              <p data-i18n="trust.techSub"></p>
+              <div class="tech-grid" id="techGrid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Reviews ═══ -->
+      <section class="section reviews" id="reviews">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <span class="section-kicker" data-i18n="reviews.eyebrow">آراء العملاء</span>
+            <h2 class="section-title" data-i18n="reviews.title">تجارب حقيقية، بلا تقييمات مُختلقة</h2>
+            <p class="section-sub" data-i18n="reviews.subtitle"></p>
+          </header>
+
+          <div class="reviews-empty" data-reveal>
+            <div class="reviews-empty__glow" aria-hidden="true"></div>
+            <div class="reviews-empty__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M10 12h28v20H21l-8 6v-6h-3V12Z"/><path d="M17 20h14M17 25h9"/></svg>
+            </div>
+            <h3 data-i18n="reviews.emptyTitle"></h3>
+            <p data-i18n="reviews.emptyDesc"></p>
+            <a href="#" class="btn btn--outline" data-wa="review" data-magnetic data-i18n="reviews.cta"></a>
+          </div>
+
+          <div class="reviews-slots" id="reviewsSlots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- ═══ FAQ ═══ -->
+      <section class="section faq" id="faq">
+        <div class="container faq__layout">
+          <header class="section-head section-head--side" data-reveal>
+            <span class="section-kicker" data-i18n="faq.eyebrow">الأسئلة الشائعة</span>
+            <h2 class="section-title" data-i18n="faq.title">كل ما تحتاج معرفته</h2>
+            <p class="section-sub" data-i18n="contact.response"></p>
+            <a href="#" class="btn btn--outline" data-wa="hello" data-magnetic data-i18n="nav.cta"></a>
+          </header>
+          <div class="faq-list" id="faqList"></div>
+        </div>
+      </section>
+
+      <!-- ═══ Contact ═══ -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <span class="section-kicker" data-i18n="contact.eyebrow">التواصل</span>
+            <h2 class="section-title" data-i18n="contact.title">لنبدأ الحديث</h2>
+            <p class="section-sub" data-i18n="contact.desc"></p>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-card" data-reveal data-tilt>
+              <div class="contact-card__top">
+                <span class="contact-card__icon" id="contactWaIcon" aria-hidden="true"></span>
+                <span class="contact-card__label" data-i18n="contact.whatsappLabel"></span>
+              </div>
+              <div class="contact-card__number" dir="ltr">0665918170</div>
+              <div class="contact-card__intl" dir="ltr">+212 665 918 170</div>
+              <p class="contact-card__hint" data-i18n="contact.response"></p>
+              <div class="contact-card__actions">
+                <a href="#" class="btn btn--whatsapp" data-wa="hello" data-magnetic>
+                  <span class="btn__wa-icon" aria-hidden="true"></span>
+                  <span data-i18n="hero.ctaWhatsapp"></span>
+                </a>
+                <button type="button" class="btn btn--outline" id="copyNumber" data-i18n="contact.copy"></button>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" data-reveal novalidate>
+              <h3 data-i18n="contact.formTitle"></h3>
+              <div class="field">
+                <label for="fName" data-i18n="contact.name"></label>
+                <input id="fName" name="name" type="text" autocomplete="name" data-i18n-placeholder="contact.namePlaceholder" />
+                <span class="field__error" data-error-for="fName"></span>
+              </div>
+              <div class="field">
+                <label for="fPlan" data-i18n="contact.plan"></label>
+                <select id="fPlan" name="plan"></select>
+              </div>
+              <div class="field">
+                <label for="fMessage" data-i18n="contact.message"></label>
+                <textarea id="fMessage" name="message" rows="3" data-i18n-placeholder="contact.messagePlaceholder"></textarea>
+              </div>
+              <button type="submit" class="btn btn--glow btn--full" data-magnetic>
+                <span data-i18n="contact.submit"></span>
+                <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </button>
+              <p class="contact-form__note" data-i18n="contact.note"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="#hero" class="brand" aria-label="BILBILALVD">
+            <span class="brand__mark" dir="ltr">
+              <span class="brand__glyph">B</span>
+              <span class="brand__word">BILBILALVD</span>
+            </span>
+          </a>
+          <p data-i18n="footer.tagline"></p>
+          <span class="verified-badge verified-badge--footer">
+            <span class="verified-badge__icon" id="footerVerifiedIcon"></span>
+            <span data-i18n="trust.verifiedTag"></span>
+          </span>
+        </div>
+
+        <div class="footer__col">
+          <h4 data-i18n="footer.quick"></h4>
+          <a href="#plans" data-i18n="nav.plans"></a>
+          <a href="#trust" data-i18n="nav.trust"></a>
+          <a href="#reviews" data-i18n="nav.reviews"></a>
+          <a href="#faq" data-i18n="nav.faq"></a>
+        </div>
+
+        <div class="footer__col">
+          <h4 data-i18n="footer.legal"></h4>
+          <button type="button" data-legal="privacy" data-i18n="legal.privacyTitle"></button>
+          <button type="button" data-legal="terms" data-i18n="legal.termsTitle"></button>
+          <button type="button" data-legal="refund" data-i18n="legal.refundTitle"></button>
+          <button type="button" data-legal="contact" data-i18n="legal.contactTitle"></button>
+        </div>
+
+        <div class="footer__col">
+          <h4 data-i18n="footer.contact"></h4>
+          <a href="#" data-wa="hello" dir="ltr">+212 665 918 170</a>
+          <a href="#" data-wa="hello" dir="ltr">0665918170</a>
+          <p class="footer__note" data-i18n="contact.response"></p>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span>© <span id="year">2026</span> BILBILALVD — <span data-i18n="footer.rights"></span></span>
+        <span data-i18n="footer.independent"></span>
+      </div>
+    </footer>
+
+    <!-- ═══ Floating WhatsApp & Scroll Top ═══ -->
+    <a href="#" class="wa-float" id="waFloat" data-wa="hello" target="_blank" rel="noopener noreferrer"
+       data-i18n-aria="wa.float" aria-label="تواصل عبر واتساب">
+      <span class="wa-float__pulse" aria-hidden="true"></span>
+      <span class="wa-float__icon" aria-hidden="true"></span>
+      <span class="wa-float__label" data-i18n="wa.float"></span>
+    </a>
+
+    <button type="button" class="to-top" id="toTop" aria-label="Top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+    </button>
+
+    <!-- ═══ Legal Modal ═══ -->
+    <div class="legal-modal" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+      <div class="legal-modal__backdrop" data-legal-close></div>
+      <div class="legal-modal__panel" role="document">
+        <div class="legal-modal__head">
+          <h2 id="legalTitle"></h2>
+          <button type="button" class="legal-modal__close" data-legal-close data-i18n-aria="footer.close" aria-label="إغلاق">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="legal-modal__body" id="legalBody"></div>
+        <div class="legal-modal__foot">
+          <span id="legalUpdated"></span>
+          <a href="#" data-wa="hello" class="btn btn--small btn--whatsapp">
+            <span class="btn__wa-icon" aria-hidden="true"></span>
+            <span data-i18n="wa.float"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  </body>
+</html>
